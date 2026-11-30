@@ -118,12 +118,17 @@ body {
 .mobile-auth-wrapper {
     position: relative;
     margin: 10px 15px 20px 15px; 
-}
-.mobile-auth-buttons {
+}.mobile-auth-buttons {
     display: flex;
     width: 100%;
-    background: #303030;
-    border-radius: 55px;
+    background: linear-gradient(
+        105deg,
+        #ff4b00 0%,
+        #ff1e00 48%,
+        #3a3a3a 48.5%,
+        #3a3a3a 100%
+    );
+    border-radius: 25px;
     overflow: hidden;
     box-shadow: 0 4px 6px rgba(0,0,0,0.4);
 }
@@ -134,14 +139,23 @@ body {
     border: none;
     font-size: 15px;
     font-weight: 600;
+    background: transparent;
     cursor: pointer;
+    position: relative;
+    z-index: 2;
 }
 
 .btn-register-mobile {
     color: #ffffff;
-    background: linear-gradient(to bottom, #ff4b00, #ff1e00) !important;
     padding-right: 30px !important;
     letter-spacing: 0.5px;
+}
+
+.btn-login-mobile {
+    color: #ff4b00;
+    padding-left: 10px !important;
+    letter-spacing: 0.5px;
+}
 }
 
 .btn-login-mobile {
