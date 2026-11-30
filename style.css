@@ -122,28 +122,34 @@ body {
 .mobile-auth-buttons {
     display: flex;
     width: 100%;
-    background-image: url('images/backgroudnut.png'); 
-    background-size: cover; 
-    background-position: center left; 
-    background-repeat: no-repeat;
-    border-radius: 25px; 
-    overflow: hidden; 
-    box-shadow: 0 4px 6px rgba(0,0,0,0.4); 
+    background: #303030;
+    border-radius: 55px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.4);
 }
+
 .mobile-auth-buttons button {
-    flex: 1; 
-    padding: 18px 0; 
+    flex: 1;
+    padding: 18px 0;
     border: none;
     font-size: 15px;
-    font-weight: 600; 
-    background: transparent; 
+    font-weight: 600;
     cursor: pointer;
-    position: relative;
-    z-index: 2; 
 }
-.btn-register-mobile { color: #ffffff; padding-right: 30px !important; letter-spacing: 0.5px; }
-.btn-login-mobile { color: #ff3300; padding-left: 10px !important; letter-spacing: 0.5px; }
 
+.btn-register-mobile {
+    color: #ffffff;
+    background: linear-gradient(to bottom, #ff4b00, #ff1e00) !important;
+    padding-right: 30px !important;
+    letter-spacing: 0.5px;
+}
+
+.btn-login-mobile {
+    color: #ff4b00;
+    background: #303030 !important;
+    padding-left: 10px !important;
+    letter-spacing: 0.5px;
+}
 /* --- Thanh Danh Mục Mobile --- */
 .mobile-category-slider {
     display: flex;
