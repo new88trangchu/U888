@@ -1,4 +1,4 @@
-/* =========================================
+ /* =========================================
    1. THIẾT LẬP CƠ BẢN (CHUNG)
    ========================================= */
 * {
@@ -164,32 +164,87 @@ body {
     padding-left: 10px !important;
     letter-spacing: 0.5px;
 }
-/* --- Thanh Danh Mục Mobile --- */
+/* --- Thanh Danh Mục Mobile --- *//* --- Thanh Danh Mục Mobile --- */
 .mobile-category-slider {
     display: flex;
     align-items: center;
     width: 100%;
     margin-bottom: 20px;
+    padding: 0 10px;
+}
+
+.nav-arrow {
+    background: transparent;
+    border: none;
+    cursor: pointer;
     padding: 0 5px;
+    flex-shrink: 0;
 }
-.nav-arrow { background: transparent; border: none; cursor: pointer; padding: 0 5px; flex-shrink: 0; }
-.nav-arrow img { height: 18px; width: auto; }
+
+.nav-arrow img {
+    height: 30px;
+    width: auto;
+}
+
 .category-track {
-    display: flex; flex: 1; overflow-x: auto; scroll-behavior: smooth; gap: 24px; padding: 5px 0;
-    -ms-overflow-style: none; scrollbar-width: none;
+    display: flex;
+    flex: 1;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 18px;
+    padding: 5px 0;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
 }
-.category-track::-webkit-scrollbar { display: none; }
+
+.category-track::-webkit-scrollbar {
+    display: none;
+}
+
 .cat-item {
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    width: 65px; height: 75px; flex-shrink: 0; 
-    background-image: url('images/n1.png'); background-size: 100% 100%; background-repeat: no-repeat; background-position: center;
-    border-radius: 8px; cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 128px;
+    height: 140px;
+    flex-shrink: 0;
+
+    background-image: url('images/n1.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    border-radius: 12px;
+    cursor: pointer;
 }
-.cat-item i { font-size: 24px; color: #000; margin-bottom: 4px; }
-.cat-item span { font-size: 12px; font-weight: bold; color: #333; text-transform: uppercase; }
-.cat-item.active { background-image: url('images/n2.png'); }
-.cat-item.active i { color: #fff; text-shadow: 0 0 5px rgba(255, 255, 255, 0.5); }
-.cat-item.active span { color: #fff; }
+
+.cat-item i {
+    font-size: 38px;
+    color: #000;
+    margin-bottom: 8px;
+}
+
+.cat-item span {
+    font-size: 17px;
+    font-weight: bold;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.cat-item.active {
+    background-image: url('images/n2.png');
+}
+
+.cat-item.active i {
+    color: #fff;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+.cat-item.active span {
+    color: #fff;
+}
 
 /* --- Lưới Thẻ Game Mobile --- */
 .game-grid {
