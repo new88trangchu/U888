@@ -318,13 +318,12 @@ body {
 }
 
 /* Gắn link ảnh tương ứng cho từng Icon */
-.icon-home { background-image: url('images/home.c604aef946d597f9.png'); }
-.icon-cashback { background-image: url('images/discount.893c76d8f933c227.png'); }
-.icon-promo { background-image: url('images/promotion.f01439079b1c2cb8.png'); }
-.icon-cskh { background-image: url('images/chat.c12f24cf66718e55.png'); }
-.icon-account { background-image: url('images/user.94651c996b00dff5.png'); }
-
-/* =========================================
+.icon-home { background-image: url('images/home.png'); }
+.icon-cashback { background-image: url('images/cashback.png'); }
+.icon-promo { background-image: url('images/promo.png'); }
+.icon-cskh { background-image: url('images/cskh.png'); }
+.icon-account { background-image: url('images/account.png');
+              }/* =========================================
    3. GIAO DIỆN MÁY TÍNH (PC - Tablet ngang)
    ========================================= */
 @media (min-width: 768px) {
