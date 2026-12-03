@@ -299,18 +299,13 @@ body {
 
 /* Thiết lập khung hiển thị Icon (CSS Sprite) */
 .nav-icon {
-    width: 35px; 
-    height: 35px;
+    width: 40px;
+    height: 40px;
     margin-bottom: 4px;
-    
-    /* Kéo giãn ảnh gấp đôi theo chiều dọc vì mỗi file chứa 2 trạng thái */
-    background-size: 100% 200%; 
-    
-    /* Mặc định hiển thị nửa trên (xám) */
-    background-position: top; 
+    background-size: contain;
+    background-position: center;
     background-repeat: no-repeat;
-    transition: background-position 0.2s; /* Hiệu ứng chuyển màu mượt */
-}
+}}
 
 /* Khi có class .active, trượt hình nền để hiển thị nửa dưới (màu cam) */
 .nav-item.active .nav-icon {
@@ -322,8 +317,8 @@ body {
 .icon-cashback { background-image: url('images/cashback.png'); }
 .icon-promo { background-image: url('images/promo.png'); }
 .icon-cskh { background-image: url('images/cskh.png'); }
-.icon-account { background-image: url('images/account.png');
-              }/* =========================================
+.icon-account { background-image: url('images/account.png'); }    
+}/* =========================================
    3. GIAO DIỆN MÁY TÍNH (PC - Tablet ngang)
    ========================================= */
 @media (min-width: 768px) {
